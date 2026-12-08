@@ -1,4 +1,4 @@
-# Computer-Vision-Assignment-1
+# Computer Vision Assignment 1 (ENCS5343)
 Computer Vision Assignment # 1
 
 ![image](https://github.com/Rama1972001/Computer-Vision-Assignment-1/assets/110572038/2bae2680-48a9-446a-bbb2-5dc10b743e52)
